@@ -63,6 +63,7 @@ int searpc_named_pipe_server_start(SearpcNamedPipeServer *server);
 struct _SearpcNamedPipeClient {
     char path[4096];
     SearpcNamedPipe pipe_fd;
+    gboolean ignore_connect_err;
 };
 
 typedef struct _SearpcNamedPipeClient LIBSEARPC_API SearpcNamedPipeClient;
