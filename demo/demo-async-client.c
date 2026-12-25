@@ -133,7 +133,7 @@ main(int argc, char *argv[])
     rpc_client->async_send = transport_send;
     rpc_client->async_arg = (void *)(long)transport;
 
-    /* call the client-side funcion */
+    /* call the client-side function */
     searpc_client_async_call__int(rpc_client, "searpc_strlen",
                                   strlen_callback, "user data",
                                   1, "string", "hello searpc");

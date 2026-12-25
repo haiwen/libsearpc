@@ -60,7 +60,7 @@ static char *transport_callback(void *arg, const char *fcall_str,
     return g_strndup(pac_ret->data, *ret_len);
 }
 
-/*The function is copied from searpc-server.c for convience*/
+/*The function is copied from searpc-server.c for convenience*/
 void
 searpc_set_objlist_to_ret_object (json_t *object, GList *ret)
 {
@@ -109,7 +109,7 @@ rpc_string_test(int sockfd, struct sockaddr_in *servaddr, SearpcClient *rpc_clie
 {
     int ret;
     char str[16] = "hello searpc";
-    /* call the client-side funcion */
+    /* call the client-side function */
     ret = searpc_client_call__int(rpc_client, "searpc_strlen", &error,
                                   1, "string", str);
     if (error != NULL) {

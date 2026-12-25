@@ -55,7 +55,7 @@ static json_t *json_serialize_pspec (const GValue *value)
             }
             break;
         default:
-            g_warning("Unsuppoted type `%s'",g_type_name (G_VALUE_TYPE (value)));
+            g_warning("Unsupported type `%s'",g_type_name (G_VALUE_TYPE (value)));
     }
     return json_null();
 }
