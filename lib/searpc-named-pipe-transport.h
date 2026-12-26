@@ -20,7 +20,7 @@ extern "C" {
 #define LIBSEARPC_API
 #endif
 
-// Implementatin of a searpc transport based on named pipe. It uses unix domain
+// Implementation of a searpc transport based on named pipe. It uses unix domain
 // sockets on linux/osx, and named pipes on windows.
 //
 // On the server side, there is a thread that listens for incoming connections,

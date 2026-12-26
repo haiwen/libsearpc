@@ -39,7 +39,7 @@ char *searpc_marshal_set_ret_common (json_t *object, gsize *len, GError *error);
 /**
  * searpc_server_init:
  *
- * Inititalize searpc server.
+ * Initialize searpc server.
  */
 LIBSEARPC_API
 void searpc_server_init (RegisterMarshalFunc register_func);
@@ -47,7 +47,7 @@ void searpc_server_init (RegisterMarshalFunc register_func);
 /**
  * searpc_server_init_with_slow_log:
  *
- * Inititalize searpc server with slow log file.
+ * Initialize searpc server with slow log file.
  */
 LIBSEARPC_API int
 searpc_server_init_with_slow_log (RegisterMarshalFunc register_func,
@@ -123,7 +123,7 @@ gboolean searpc_server_register_function (const char *service,
  *
  * Call a registered function @func of a service.
  *
- * Returns the serialized representatio of the returned value.
+ * Returns the serialized representation of the returned value.
  */
 LIBSEARPC_API
 gchar *searpc_server_call_function (const char *service,
